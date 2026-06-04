@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hola, soy Agustín Díaz Lallana 👋
 
-<!--
-**Aggusttin/Aggusttin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | Cloud & IT Operations
 
-Here are some ideas to get you started:
+Desarrollador de software radicado en Córdoba, Argentina. Me especializo en construir aplicaciones SaaS escalables, diseñando arquitecturas backend robustas y gestionando su despliegue en la nube. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actualmente combino el desarrollo de código con la administración de infraestructura corporativa B2B, lo que me permite tener una visión completa del ciclo de vida de un producto.
+
+---
+
+### 💻 Tech Stack Principal
+
+*   **Backend & Base de Datos:** NestJS, Node.js, Python, PostgreSQL, REST APIs.
+*   **Frontend:** React.js, Next.js, TypeScript, Tailwind CSS.
+*   **Cloud & DevOps:** AWS (EC2/S3), Vercel, Git/GitHub, Integración Continua (CI/CD).
+*   **Sistemas:** Linux Bash, VMware, Microsoft 365.
+
+---
+
+### 🚀 Proyectos Destacados
+
+#### 1. Plataforma SaaS de Gestión de Proyectos
+Sistema *Agile* diseñado para la planificación de sprints y seguimiento visual mediante tableros Kanban.
+*   **Características:** Autenticación JWT, control de roles avanzado y automatización de requerimientos técnicos (PRDs y User Stories) integrando IA generativa (Gemini 2.0 Flash).
+*   **Stack:** NestJS, Next.js, PostgreSQL, TypeORM.
+
+#### 2. [MindSync](https://github.com/Aggusttin/MindSync)
+Aplicación Full Stack diseñada para optimizar la gestión de datos de pacientes y la sincronización automatizada de diagnósticos clínicos.
+*   **Stack:** React.js, Python, SQL.
+
+---
+
+### 📫 Conecta conmigo
+*   **LinkedIn:** [agustin-diaz-lallana](https://linkedin.com/in/agustin-diaz-lallana-5021341ba)
+*   **Email:** agusdiazlallana@gmail.com
