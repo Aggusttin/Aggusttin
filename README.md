@@ -19,25 +19,18 @@ Actualmente combino el desarrollo de código con la administración de infraestr
 
 ### 🚀 Proyectos Destacados
 
-#### 1. Plataforma SaaS de Gestión de Proyectos
+#### 1. [Plataforma SaaS de Gestión de Proyectos](https://github.com/Aggusttin/ai-project-manager)
 Sistema *Agile* diseñado para la planificación de sprints y seguimiento visual mediante tableros Kanban.
-*   **Características:** Autenticación JWT, control de roles avanzado y automatización de requerimientos técnicos (PRDs y User Stories) integrando IA generativa (Gemini 2.0 Flash).
-*   **Stack:** NestJS, Next.js, PostgreSQL, TypeORM.
+*   **Características:** Autenticación JWT, control de roles avanzado y automatización de requerimientos técnicos integrando IA generativa (Gemini 2.0 Flash).
+*   **Stack:** NestJS, Next.js, PostgreSQL, TypeORM, TypeScript.
 
 #### 2. [MindSync](https://github.com/Aggusttin/MindSync)
-# MindSync 🧠
-**Plataforma EdTech de Aprendizaje Colaborativo**
-
-MindSync es una aplicación web multiplataforma (PWA) diseñada para revolucionar la forma en que los estudiantes forman grupos de estudio. Desarrollada como Tesis final de Analista en Software.
-
-## 🚀 Desarrollo y Arquitectura
-* **Algoritmo de Emparejamiento:** El sistema implementa un test diagnóstico (VARK) para identificar el estilo de aprendizaje del usuario y utiliza algoritmos en el backend para sugerir grupos altamente compatibles.
-* **Arquitectura Serverless:** Backend desarrollado con Node.js y Cloud Functions, garantizando escalabilidad automática.
-* **Base de Datos en Tiempo Real:** Uso de Cloud Firestore (NoSQL) para sincronización de datos de perfiles, eventos y ofertas laborales.
-* **Frontend Moderno:** Interfaz de usuario dinámica construida con React.js / Next.js.
+Plataforma EdTech multiplataforma (PWA) diseñada para optimizar el aprendizaje colaborativo.
+*   **Características:** Algoritmo de emparejamiento basado en perfiles VARK (Visual, Auditivo, Kinestésico), arquitectura Serverless y base de datos en tiempo real.
+*   **Stack:** React.js, Next.js, Node.js, Python, Cloud Firestore.
 
 ---
 
 ### 📫 Conecta conmigo
-*   **LinkedIn:** [agustin-diaz-lallana](https://linkedin.com/in/agustin-diaz-lallana-5021341ba)
+*   **LinkedIn:** [Agustín Díaz Lallana](https://linkedin.com/in/agustin-diaz-lallana-5021341ba)
 *   **Email:** agusdiazlallana@gmail.com
