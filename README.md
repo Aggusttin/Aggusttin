@@ -25,8 +25,16 @@ Sistema *Agile* diseñado para la planificación de sprints y seguimiento visual
 *   **Stack:** NestJS, Next.js, PostgreSQL, TypeORM.
 
 #### 2. [MindSync](https://github.com/Aggusttin/MindSync)
-Aplicación Full Stack diseñada para optimizar la gestión de datos de pacientes y la sincronización automatizada de diagnósticos clínicos.
-*   **Stack:** React.js, Python, SQL.
+# MindSync 🧠
+**Plataforma EdTech de Aprendizaje Colaborativo**
+
+MindSync es una aplicación web multiplataforma (PWA) diseñada para revolucionar la forma en que los estudiantes forman grupos de estudio. Desarrollada como Tesis final de Analista en Software.
+
+## 🚀 Desarrollo y Arquitectura
+* **Algoritmo de Emparejamiento:** El sistema implementa un test diagnóstico (VARK) para identificar el estilo de aprendizaje del usuario y utiliza algoritmos en el backend para sugerir grupos altamente compatibles.
+* **Arquitectura Serverless:** Backend desarrollado con Node.js y Cloud Functions, garantizando escalabilidad automática.
+* **Base de Datos en Tiempo Real:** Uso de Cloud Firestore (NoSQL) para sincronización de datos de perfiles, eventos y ofertas laborales.
+* **Frontend Moderno:** Interfaz de usuario dinámica construida con React.js / Next.js.
 
 ---
 
