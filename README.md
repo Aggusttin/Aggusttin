@@ -1,4 +1,4 @@
-# Hola, soy Agustín Díaz Lallana 👋
+# Hola, soy Agustín Díaz Lallana
 
 ### Full Stack Developer | Cloud & IT Operations
 
@@ -8,7 +8,7 @@ Actualmente combino el desarrollo de código con la administración de infraestr
 
 ---
 
-### 💻 Tech Stack Principal
+### Tech Stack Principal
 
 *   **Backend & Base de Datos:** NestJS, Node.js, Python, PostgreSQL, REST APIs.
 *   **Frontend:** React.js, Next.js, TypeScript, Tailwind CSS.
@@ -17,7 +17,7 @@ Actualmente combino el desarrollo de código con la administración de infraestr
 
 ---
 
-### 🚀 Proyectos Destacados
+### Proyectos Destacados
 
 #### 1. [Plataforma SaaS de Gestión de Proyectos](https://github.com/Aggusttin/ai-project-manager)
 Sistema *Agile* diseñado para la planificación de sprints y seguimiento visual mediante tableros Kanban.
@@ -31,6 +31,6 @@ Plataforma EdTech multiplataforma (PWA) diseñada para optimizar el aprendizaje 
 
 ---
 
-### 📫 Conecta conmigo
+### Conecta conmigo
 *   **LinkedIn:** [Agustín Díaz Lallana](https://linkedin.com/in/agustin-diaz-lallana-5021341ba)
 *   **Email:** agusdiazlallana@gmail.com
